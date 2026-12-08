@@ -235,6 +235,8 @@
 - [CheerLights](https://cheerlights.com/cheerlights-turns-15/)
 - [PhysCAD](https://physcad.io)
 - [DabbleCAD](https://github.com/DJMcNewgent/DabbleCAD)
+- [CircuitPython 11](https://blog.adafruit.com/2026/12/07/circuitpython-11-0-0-released/)
+- [Chili Pepper](https://www.crowdsupply.com/korallum-atelier-no-1/chili-pepper-dev-kit) via [Adafruit](https://blog.adafruit.com/2026/12/07/chili-pepper-an-esp32-s3-board-for-open-source-digital-instruments/)
 
 ## Livestream ideas
 
