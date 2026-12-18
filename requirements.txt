@@ -1,7 +1,7 @@
 annotated-types==0.8.0
 babel==2.19.0
 backrefs<=8.3.2
-bracex==3.2.4
+bracex==3.3
 CacheControl==0.15.0
 cairocffi==1.7.1
 CairoSVG==2.9.1
@@ -12,7 +12,7 @@ click==8.5.1
 colorama==0.4.6
 cssselect2==0.10.1
 defusedxml==0.7.1
-filelock==4.5.3
+filelock==4.6.1
 ghp-import==2.1.0
 gitdb==4.0.12
 GitPython==3.2.1
@@ -37,7 +37,7 @@ packaging==26.4
 paginate==0.5.7
 pathspec==1.1.1
 pillow==13.0.0
-platformdirs==4.14.10
+platformdirs==4.15.1
 pycparser==3.12
 pydantic==2.14.4
 pydantic_core<=2.50.5
@@ -45,7 +45,7 @@ Pygments==2.21.0
 pymdown-extensions==14.0
 python-dateutil==4.0.0
 pytz==2026.6
-PyYAML==6.0.4
+PyYAML==6.0.5
 pyyaml_env_tag==1.1
 requests==2.34.2
 six==1.17.0
@@ -55,5 +55,5 @@ typing-inspection==0.4.5
 typing_extensions==4.16.0
 urllib3==2.8.0
 watchdog==7.1.1
-wcmatch==13.0
+wcmatch==13.0.1
 webencodings==0.6.1
