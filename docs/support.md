@@ -28,6 +28,7 @@ Thank you to our current sponsors:
 * Tod Kurt
 * John Park
 * Andrew Willis
+* Jason Coon
 
 And to our former sponsors:
 
