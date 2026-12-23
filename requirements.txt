@@ -1,7 +1,7 @@
 annotated-types==0.8.0
 babel==2.19.0
-backrefs<=8.3.2
-bracex==3.3
+backrefs<=8.3.3
+bracex==3.4
 CacheControl==0.15.0
 cairocffi==1.7.1
 CairoSVG==2.9.1
@@ -42,7 +42,7 @@ pycparser==3.12
 pydantic==2.14.4
 pydantic_core<=2.50.5
 Pygments==2.21.0
-pymdown-extensions==14.0
+pymdown-extensions==14.0.1
 python-dateutil==4.0.0
 pytz==2026.6
 PyYAML==6.0.5
@@ -55,5 +55,5 @@ typing-inspection==0.4.5
 typing_extensions==4.16.0
 urllib3==2.8.1
 watchdog==7.1.1
-wcmatch==13.0.1
+wcmatch==13.0.2
 webencodings==0.6.1
