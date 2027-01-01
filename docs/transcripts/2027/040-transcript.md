@@ -8,6 +8,7 @@ title: "Episode 40 Transcript - Head Games"
 Happy New Year and welcome to the Bootloader. I'm Paul Cutler
 
 **Tod** 
+
 And I'm Tod Kurt. This month we're doing something a bit different in
 celebration of the release of CircuitPython 11. We'll spend about five minutes
 on a couple of notable things new to CircuitPython this year, and then a new
@@ -16,6 +17,7 @@ total. For detailed show notes and transcripts, visit thebootloader.net. Paul,
 start us off.
 
 **Paul** 
+
 CircuitPython 11 was released on December 11th, and 11.0.1 followed up
 ten days later. CircuitPython 11 has a ton of improvements, and if you didn't
 read the release notes, we wanted to cover some of our favorite things from the
@@ -48,6 +50,7 @@ helper libraries and documentation, is a great way for someone looking to make
 their own games to get started.
 
 **Tod** 
+
 Yeah, this this is pretty pretty interesting. The fact that it's a a C,
 it's a core C module means it can do things speed wise that you could never do
 writing your own game engine in in in CircuitPython, and. It runs separately
@@ -58,17 +61,21 @@ concept of a frame rate that you set, and then you do a you know the game field
 all that kind of stuff. So yeah, I'm very excited to play around with this.
 
 **Paul** 
+
 Yeah, the the demos and the guides are just fantastic. I really want to
 see more people building on top of this because I think it opens CircuitPython
 up to a whole different group of people that aren't using it today.
 
 **Tod**
+
 Totally.
 
 **Paul**
+
 What's your first one for us?
 
 **Tod** 
+
 So, one of the downsides of CircuitPython is that every non-core library
 module that you import, like if you're writing proper object-oriented code, you
 import various things that uses up the precious RAM that you have in
@@ -115,6 +122,7 @@ RAM, but it's actually not. You can do the same thing now in CircuitPython, but
 with things like image files or bitmaps or whatever.
 
 **Paul** 
+
 I'm glad you covered this one because just reading the release notes, I
 don't think that story really comes through. I know I didn't pick it up. And
 that's really a big deal when you reduce the RAM usage on these smaller chips,
@@ -122,6 +130,7 @@ because it's it's very frustrating when you're trying to do something. Also, the
 next thing you know is out of memory errors pop up.
 
 **Tod** 
+
 Yeah, yeah, it's it's something that you don't think you you should run
 into because like by default these chips like oh they've got in the C3 has like
 256 k of RAM and then the Pico has like 512 k bytes of RAM, but then you
@@ -130,6 +139,7 @@ the scenes for you like all the USB stuff and the Wi-Fi stuff, and so it adds up
 quick. It adds up quick. So what's your next one for this time?
 
 **Paul** 
+
 There's a bunch of display-related changes in CircuitPython 11. A
 long-requested feature is LVGL graphics, which stands for Light and Versatile
 Graphics Library, and that's now available in CircuitPython with display I/O on
@@ -154,6 +164,7 @@ deprecated and will be removed in CircuitPython 12.
 You now use a deinit function to release the display
 
 **Tod** 
+
 this being able to support multiple multiple displays at runtime is
 huge. Like you could before set a compile time variable when you're recompiling
 the whole CircuitPython firmware to support really only two displays. There was
@@ -170,16 +181,20 @@ CircuitPython versions on the smaller boards.
 So hey, now we can have lots of little OLEDs or lots of little TFT displays.
 
 **Paul** 
+
 Now someone can create the monster eyes that we see so often, but make
 it cross-eyed because they can control the two displays at different times.
 
 **Tod**
+
 Totally.
 
 **Paul**
+
 What's your next one?
 
 **Tod** 
+
 So in addition to the already extensive USB device support,
 CircuitPython can now appear as a USB audio device to your computer via the USB
 underscore audio core module. This is in addition to the USB underscore video
@@ -215,12 +230,14 @@ would like work, but like ninety percent of the time, which is kind of
 frustrating on a keyboard or a gamepad. But but now it's it's much much better.
 
 **Paul** 
+
 The Fruit Jam's been out for a year and a half, and it's interesting to
 see how they keep building CircuitPython on top of that just to make it better
 and better. I mean, it was a pretty powerful little mini computer to begin with.
 Yeah, and this just makes it. Even better, yeah.
 
 **Tod** 
+
 As as as like we've seen from various projects from from the various
 Adafruit folk, like John Park doing like amazing video game emulators, like
 this. The the Fruit Jam board is incredible, but all that stuff has been done in
@@ -228,6 +245,7 @@ like Arduino or the lower level Pico SDK. But now we can do we can exercise the
 board almost completely with CircuitPython, which is which is kind of amazing.
 
 **Paul** 
+
 But wait, there's more. And if your eyes glaze over from reading the
 release notes, a couple of other things to call out in CircuitPython 11. There's
 now five gigahertz networking support, assuming you've got the right chipset for
@@ -240,6 +258,7 @@ talk like a pirate language has also been removed. No more linking to that for
 me on the annual talk like a pirate day on social media.
 
 **Tod** 
+
 Yup. Yeah it's it's um it's it's amazing that CircuitPython has native
 language support for a bunch of different human languages and talk like a pirate
 was sort of like a joke in a sort of exercise the idea. So you know.
@@ -251,6 +270,7 @@ Because it you know made the made the strings the error strings too large or
 something.
 
 **Paul** 
+
 One of the things you might have noticed is a lot of the stuff in
 CircuitPython 11 is for that new ESP32 P4 chip. I've been on the waiting list
 for what seems like months to get my hands on a Metro board with the P4 baked
@@ -258,20 +278,25 @@ in. And I'm I'm excited once it gets back in stock to get my hands on one to to
 actually put some of this stuff into action.
 
 **Tod** 
+
 Yeah, I'm I'm I'm very amused by the ESP32 P4 because it's I think it's
 like the first ESP32 that we all think of as Wi Fi that doesn't have Wi Fi.
 
 **Paul**
+
 Right.
 
 **Tod** 
+
 So every every ESP32 P4 board you see will also have another ESP32 on it
 just to do Wi Fi and Bluetooth.
 
 **Paul**
+
 That's what it takes.
 
 **Tod** 
+
 Yeah, but I but I expect to see something like a fruit jam. At least I
 would expect something out of Adafruit that's kind of like the fruit jam. Board,
 but with ESP32 P4. Like I think the Metro is like the start, but I think there
@@ -279,9 +304,11 @@ might be something in the future, or at least I would expect because it's it's
 such a powerful chip. It can it can drive like so much stuff.
 
 **Paul**
+
 Right. What's your next one for us?
 
 **Tod** 
+
 So as you can see from all these things, the rate of CircuitPython
 development this year has increased enormously. Part of this is because of the
 AI assisted debugging and testing that that all the core developers have been
@@ -324,6 +351,7 @@ some of the existing boards that CircuitPython supports. If you want to try it
 out,
 
 **Paul** 
+
 yeah, try it out and get and test it and give them give them some
 feedback. I know I interviewed Scott. I don't know four or five months ago when
 we talked a little bit about Zephyr and we talked a little bit about hardware in
@@ -336,14 +364,17 @@ I hang out in the CircuitPython development channel on on Discord. And I almost
 said IRC. It's been 20 years since I've been an IRC.
 
 **Tod**
+
 The new IRC, yeah, exactly.
 
 **Paul** 
+
 And you're right. You just see all the GitHub commits just coming
 through, and it's like I can't even process, you know, what they're doing, much
 less what's what's new and what's coming.
 
 **Tod** 
+
 Yeah, and and there are so many so many changes we didn't cover. Like
 there's a bunch of cool new audio effect changes, just like fixes. But there's
 been a ton of fixes, things that were. A little weird, like with color parsing,
@@ -352,6 +383,7 @@ yeah, so it's just it's just amazing. There's just just a lot of a lot of really
 good fixes that have happened this last year.
 
 **Paul** 
+
 Yeah, this has been a really positive experience, I think, for LLM
 usage because you can see in in the commits, like Dan will say, Claude helped me
 do this. Claude found this, but I reviewed it and that kind of kind of stuff,
@@ -359,6 +391,7 @@ and it's helped speed up development so much. So, tell us about your new
 hardware dongle.
 
 **Tod** 
+
 All right, so I've I've one I've one sort of like sort of normal
 bootloader topic this time, and that's that there is a new thing out going to be
 coming out soon called the Frame Pico Two. It's a little square red dongle
@@ -428,20 +461,24 @@ framework expansion boards. And now I have a nice little outline in Keycat I can
 use from their board.
 
 **Paul**
+
 Nice.
 
 **Tod** 
+
 But um, but they're launching on Crowd Supply soon. There's a link in
 the show notes to the to the Crowd Supply and to the GitHub. But yeah, looks
 like a pretty cool little board. I can't wait to try it out. I'm gonna back them
 whenever it comes online.
 
 **Paul** 
+
 Yeah, that's a really really neat use to that framework part that they
 use. So it's been it's been a while since you talked about the framework on the
 show. How has your experience been been with it?
 
 **Tod** 
+
 Oh, it's great. I mean, it's um it's a it's it's their lowest cost
 laptop. Like they've got.
 
@@ -460,6 +497,7 @@ without a display and without a GUI, and it's cool to see what Linux GUIs are
 like, which I normally don't experience much of.
 
 **Paul** 
+
 If you visit the homepage to thebootloader.net, we have a link to
 submit stories to us via email, and from time to time, listeners do. Here's a
 quick run through of some of the submissions that didn't make the cut as their
@@ -478,12 +516,14 @@ after every change. It's available for Mac OS or Windows, and we'll have links
 to all of these in our show notes.
 
 **Tod** 
+
 Yep. And Pratyush writes tickets by Odbrick, which is a self-hosted
 issue tracker that also includes Kanban board for engineering teams. It doesn't
 require Docker and runs on Windows and Linux and is licensed under the AGPL
 three point oh.
 
 **Paul** 
+
 Hridya, who is only fifteen, shares Kelvin, a PCB design suite written
 in Rust and licensed under the GPL three point oh. Kelvin runs locally with the
 GPU canvas and puts six different editors in one window, including schematic,
@@ -493,6 +533,7 @@ more. It's benchmarked at over nine times faster than the KiCad CLI and also
 features MCP integration if you want to use AI with it, which is optional.
 
 **Tod** 
+
 Mike writes in about a tool at datasheets.pro/i2c-addresses that helps
 in running an I2C scan. When you do an I2C scan, it prints the address, such as
 zero x seventy six, and stops there. It doesn't tell you which chip answered.
@@ -502,13 +543,16 @@ you which chip sits at that address, each with its own source. It covers almost
 fourteen thousand chips in total, with links to their datasheets and more.
 
 **Paul** 
+
 Yeah, that's one worth checking out. Just fourteen thousand datasheets
 alone cataloged on one website is pretty impressive.
 
 **Tod**
+
 Totally.
 
 **Paul** 
+
 And then, lastly, is the Genesis Mini from AxioMeta. If you are someone
 you know is looking to get into Arduino, I think this is worth checking out. The
 Genesis Mini is a carrier board with an ESP32S3 with Bluetooth and Wi-Fi built
